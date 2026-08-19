@@ -61,6 +61,17 @@ export const projects = [
     githubUrl: null,
     liveUrl: 'https://www.legacypoolco.com/',
   },
+  {
+    id: 7,
+    title: "Room Planner",
+    description:
+      'A web application that allows users to design and visualize room layouts. Users can drag and drop furniture, adjust dimensions, and see a rough 3D representation of their space.',
+    image: '/images/room-planner.png',
+    chips: ['Vue3', 'Three.js', 'CSS'],
+    category: 'personal',
+    githubUrl: 'https://github.com/TaiMeade/room-planner',
+    liveUrl: 'https://taimeade.github.io/room-planner',
+  }
 ]
 
 export const categories = [
