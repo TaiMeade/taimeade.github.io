@@ -13,7 +13,16 @@
  *   tags        — Array of tag strings
  *   load        — Dynamic import returning the raw markdown string
  */
-export const posts = [  
+export const posts = [
+  {
+    slug: 'mid-september-life-update',
+    title: 'Mid-September Life Update',
+    description:
+      'A quick update on what I\'ve been up to lately, including some personal and professional highlights.',
+    date: '2026-09-13',
+    tags: ['life', 'personal', 'reflection'],
+    load: () => import('../posts/mid-september-life-update.md?raw'),
+  },
   {
     slug: 'my-new-website',
     title: 'My New Website',
