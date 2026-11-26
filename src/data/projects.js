@@ -71,7 +71,18 @@ export const projects = [
     category: 'personal',
     githubUrl: 'https://github.com/TaiMeade/room-planner',
     liveUrl: 'https://taimeade.github.io/room-planner',
-  }
+  },
+  {
+    id: 8,
+    title: 'Enchanted Circle Trades',
+    description:
+      'A professional business website for a contracting and handyman service in Taos, New Mexico. Features service listings, the service area, and a free-estimate request form.',
+    image: '/images/enchanted-circle-trades.jpg',
+    chips: ['Vue', 'Vuetify', 'Tailwind CSS'],
+    category: 'website',
+    githubUrl: 'https://github.com/TaiMeade/enchanted-circle-trades-new-mexico',
+    liveUrl: 'https://ectnm.com/',
+  },
 ]
 
 export const categories = [

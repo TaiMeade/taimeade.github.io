@@ -9,6 +9,9 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
+    // Pages like /blog and /services are routes in the Vue app, not files:
+    // any address without a matching file gets index.html.
+    "not_found_handling": "single-page-application",
     // Every request goes through worker/index.js first, so www can redirect.
     // (Each one counts toward the free plan's 100,000 requests a day.)
     "run_worker_first": true
