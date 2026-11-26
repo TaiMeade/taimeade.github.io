@@ -1,0 +1,24 @@
+// Cloudflare Workers: the built site (dist/) at https://taimeade.com.
+// Deployed by .github/workflows/deploy.yml on every push to main, or by hand
+// with `npm run deploy` (after `npx wrangler login`).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "taimeade-portfolio",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // Every request goes through worker/index.js first, so www can redirect.
+    // (Each one counts toward the free plan's 100,000 requests a day.)
+    "run_worker_first": true
+  },
+  // Cloudflare creates and manages these two DNS records on deploy.
+  "routes": [
+    { "pattern": "taimeade.com", "custom_domain": true },
+    { "pattern": "www.taimeade.com", "custom_domain": true }
+  ],
+  // Only the real domain: no *.workers.dev address or preview URLs.
+  "workers_dev": false,
+  "preview_urls": false
+}

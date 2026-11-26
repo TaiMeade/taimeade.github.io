@@ -9,6 +9,9 @@ dist/
 .env.local
 .env.*.local
 
+# Wrangler's local cache
+.wrangler/
+
 # Logs
 *.log
 npm-debug.log*

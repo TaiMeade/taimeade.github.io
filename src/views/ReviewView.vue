@@ -101,7 +101,7 @@
           <!-- Consent -->
           <label class="consent">
             <input v-model="form.consent" type="checkbox" class="consent-box" />
-            <span>You may publish this review (with my name and business) on taimeade.github.io</span>
+            <span>You may publish this review (with my name and business) on taimeade.com</span>
           </label>
 
           <!-- Honeypot: hidden from real users; bots fill it and get dropped -->
